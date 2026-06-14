@@ -1,4 +1,4 @@
-# Hi, I'm Feixue Eimys Drift 👋
+# Hi, I'm Feixue Eimys Drift 
 
 I am a Communication Engineering undergraduate student interested in **Edge AIoT**, **Embedded Linux**, and **Intelligent Hardware Systems**.
 
@@ -18,7 +18,7 @@ RAG-based Knowledge Service
 Orange Pi + STM32 Edge AIoT Control System
 ```
 
-## 📌 Projects
+##  Projects
 
 ### 1. STM32 Environment Sensing and Actuator Control Terminal
 
@@ -77,7 +77,7 @@ Agent control layer of the EdgeAIoT system.
 
 Repository: planned
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 * Languages: C, Python, C++ basics, Verilog, MATLAB
 * Embedded: STM32, FreeRTOS, UART, I2C, SPI, ADC, PWM, OLED, ESP8266
@@ -85,6 +85,6 @@ Repository: planned
 * Edge AI: Whisper, Ollama, FastAPI, RAG, ChromaDB, Agent Tool Calling
 * Tools: VSCode, Keil, STM32CubeMX, MATLAB, GitHub
 
-## 🎯 Goal
+##  Goal
 
 My goal is to become an engineer who can build practical **Edge AIoT systems**, combining embedded devices, Linux gateways, AI services, and intelligent hardware control.
