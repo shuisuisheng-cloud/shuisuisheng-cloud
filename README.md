@@ -4,7 +4,7 @@ I am a Communication Engineering undergraduate student focusing on **Edge AIoT**
 
 My current work focuses on building a practical EdgeAIoT system that connects embedded devices, Linux gateways, AI services, and intelligent control agents.
 
-## 🔧 Technical Direction
+##  Technical Direction
 
 I am building an EdgeAIoT system with the following layered architecture:
 
